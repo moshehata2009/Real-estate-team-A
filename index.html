@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عقارك - الرئيسية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h2>عقارك<span>.</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="properties.html">عقارات</a></li>
+            <li><a href="sell.html">للبيع</a></li>
+            <li><a href="rent.html">للإيجار</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+        <a href="add-property.html" class="contact-btn">أضف عقارك</a>
+    </nav>
+
+    <section class="hero">
+        <h1>ابحث عن منزل أحلامك</h1>
+        <p>آلاف العقارات للبيع والإيجار في جميع أنحاء المدينة</p>
+        <div class="search-box">
+            <input type="text" id="searchKeyword" placeholder="ابحث بالموقع أو الاسم...">
+            <select id="typeFilter">
+                <option value="">كل الأنواع</option>
+                <option value="شقة">شقة</option>
+                <option value="فيلا">فيلا</option>
+                <option value="منزل">منزل</option>
+                <option value="متجر">متجر</option>
+            </select>
+            <select id="purposeFilter">
+                <option value="">كل الأغراض</option>
+                <option value="للبيع">للبيع</option>
+                <option value="للإيجار">للإيجار</option>
+            </select>
+            <input type="number" id="maxPrice" placeholder="أقصى سعر (مليون)">
+            <button id="searchBtn"><i class="fas fa-search"></i> بحث</button>
+        </div>
+    </section>
+
+    <section class="properties-section">
+        <div class="section-title">
+            <h3>عقارات مميزة</h3>
+        </div>
+
+        <div class="filters">
+            <select id="sortBy">
+                <option value="default">ترتيب حسب</option>
+                <option value="priceAsc">السعر: من الأقل</option>
+                <option value="priceDesc">السعر: من الأعلى</option>
+            </select>
+        </div>
+
+        <div class="properties-grid" id="propertiesGrid"></div>
+    </section>
+
+    <!-- نافذة التفاصيل المنبثقة -->
+    <div id="propertyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">تفاصيل العقار</h3>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- نافذة التواصل المنبثقة -->
+    <div id="contactPopup" class="contact-popup">
+        <div class="popup-header">
+            <h3>تواصل مع المسوق</h3>
+            <span class="close-popup" id="closePopup">&times;</span>
+        </div>
+        <div class="contact-options" id="contactOptions"></div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 عقارك - جميع الحقوق محفوظة.</p>
+        <p>هذا الموقع مخصص للتسويق العقاري والإيجار للجميع</p>
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank" aria-label="فيسبوك"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com" target="_blank" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/201111876947" target="_blank" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
